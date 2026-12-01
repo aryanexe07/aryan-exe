@@ -280,6 +280,7 @@ export const projects: Project[] = [
     scale: '2,900 LOC',
     performance: '60fps WebGL',
     githubUrl: 'https://github.com/aryanexe07/Portfolio-V3',
+    demoUrl: 'https://oncyte.vercel.app/',
     category: 'INTERACTIVE',
   },
 ];
