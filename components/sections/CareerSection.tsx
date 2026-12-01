@@ -64,6 +64,10 @@ const trezixEntry: MajorEntryData = {
 };
 
 const minorEntries: MinorEntryData[] = [
+  { type: 'Hackathon Winner', title: 'Black Swan @ Hacklytics 2025', detail: 'Best Finance Hack — quantitative portfolio risk & stress-testing platform' },
+  { type: 'Hackathon', title: 'Sutra Labs @ CODEX 3.0', detail: 'AI & full-stack intervention orchestration engine with Next.js, FastAPI, and Rust CLI' },
+  { type: 'Engine', title: 'PolySketch', detail: 'Multi-threaded Rust & Python geometric image reconstruction engine (2.3M evals/s)' },
+  { type: 'Client Work', title: 'Resource Revolution Group', detail: 'Production corporate site for an independent Solar EPC & clean energy consultancy' },
   { type: 'Hackathon Organizing', title: 'Hackprix', detail: 'Leading and organizing the upcoming college-level hackathon with the FOSS Club team' },
   { type: 'Project', title: 'unio', detail: 'Full-stack unified workflows and collaborative data platform built post-Trezix internship' },
   { type: 'Hackathon', title: 'Smart India Hackathon (SIH)', detail: 'Engineered apix API orchestration & ULPF logistics data framework' },

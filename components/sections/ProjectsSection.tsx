@@ -243,7 +243,7 @@ export default function ProjectsSection() {
                     >
                       <GitBranch size={13} /> CODE
                     </a>
-                    {project.demoUrl && (
+                    {project.demoUrl && project.demoUrl !== 'N/A' && (
                       <a href={project.demoUrl} target="_blank" rel="noopener noreferrer"
                         style={{
                           display: 'inline-flex',
